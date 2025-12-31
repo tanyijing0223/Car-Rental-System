@@ -1,0 +1,10 @@
+1 Myvi Blue 100 Auto 4
+2 Civic White 250 Auto 0
+3 Axia Silver 80 Auto 7
+4 Vios Black 150 Auto 4
+5 X70 Red 300 Auto 2
+6 Saga Grey 90 Manual 6
+7 Alza White 180 Auto 3
+8 Hilux Silver 350 Manual 2
+9 City Blue 160 Auto 5
+10 Accord Black 400 Auto 1
